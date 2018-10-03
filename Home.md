@@ -199,7 +199,7 @@ mkdir -p "$CRAN_SOURCES"
 rsync -rtlzv --delete cran.r-project.org::CRAN/src/contrib "$CRAN_SOURCES"
 ```
 
-## Installing Packages
+## Installing Packages (CRAN and BioConductor)
 
 Before running R, make sure you have `DISPLAY` set for an available X server, some packages need it; so if you are running on a remote server, you can do:
 
